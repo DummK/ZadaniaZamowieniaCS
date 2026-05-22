@@ -1,0 +1,14 @@
+C:\Users\3K\source\repos\ZamowieniaZadanie\ZamowieniaZadanie\bin\Debug\net10.0\ZamowieniaZadanie.exe
+C:\Users\3K\source\repos\ZamowieniaZadanie\ZamowieniaZadanie\bin\Debug\net10.0\ZamowieniaZadanie.deps.json
+C:\Users\3K\source\repos\ZamowieniaZadanie\ZamowieniaZadanie\bin\Debug\net10.0\ZamowieniaZadanie.runtimeconfig.json
+C:\Users\3K\source\repos\ZamowieniaZadanie\ZamowieniaZadanie\bin\Debug\net10.0\ZamowieniaZadanie.dll
+C:\Users\3K\source\repos\ZamowieniaZadanie\ZamowieniaZadanie\bin\Debug\net10.0\ZamowieniaZadanie.pdb
+C:\Users\3K\source\repos\ZamowieniaZadanie\ZamowieniaZadanie\obj\Debug\net10.0\ZamowieniaZadanie.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\3K\source\repos\ZamowieniaZadanie\ZamowieniaZadanie\obj\Debug\net10.0\ZamowieniaZadanie.AssemblyInfoInputs.cache
+C:\Users\3K\source\repos\ZamowieniaZadanie\ZamowieniaZadanie\obj\Debug\net10.0\ZamowieniaZadanie.AssemblyInfo.cs
+C:\Users\3K\source\repos\ZamowieniaZadanie\ZamowieniaZadanie\obj\Debug\net10.0\ZamowieniaZadanie.csproj.CoreCompileInputs.cache
+C:\Users\3K\source\repos\ZamowieniaZadanie\ZamowieniaZadanie\obj\Debug\net10.0\ZamowieniaZadanie.dll
+C:\Users\3K\source\repos\ZamowieniaZadanie\ZamowieniaZadanie\obj\Debug\net10.0\refint\ZamowieniaZadanie.dll
+C:\Users\3K\source\repos\ZamowieniaZadanie\ZamowieniaZadanie\obj\Debug\net10.0\ZamowieniaZadanie.pdb
+C:\Users\3K\source\repos\ZamowieniaZadanie\ZamowieniaZadanie\obj\Debug\net10.0\ZamowieniaZadanie.genruntimeconfig.cache
+C:\Users\3K\source\repos\ZamowieniaZadanie\ZamowieniaZadanie\obj\Debug\net10.0\ref\ZamowieniaZadanie.dll
